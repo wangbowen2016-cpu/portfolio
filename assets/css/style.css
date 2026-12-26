@@ -1021,7 +1021,7 @@ html[data-lang="en"] .id-facts > div { grid-template-columns: max-content minmax
   position: relative;
   z-index: 1;
   margin: -36px 10px 0 30px;
-  padding: 14px 22px 18px;
+  padding: 50px 22px 18px; /* top 36px sit behind the sheet — keep the note clear of it */
   color: var(--ink);
   background-color: var(--paper-under);
   background-image:
@@ -2553,69 +2553,13 @@ html[data-lang="en"] .tool-area__alt { font-family: var(--font-cn); font-weight:
 .about-head { margin-bottom: 26px; }
 .about-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 44px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+  justify-items: start;
   align-items: start;
 }
-.about-lead {
-  margin: 0 0 12px;
-  font-family: var(--font-cn);
-  font-size: 17px;
-  font-weight: 600;
-  line-height: 1.8;
-  letter-spacing: .01em;
-  color: var(--ink);
-}
-.about-lead .lang--en { font-family: var(--font-en-display); font-weight: 400; font-size: 1.1em; line-height: 1.5; letter-spacing: -.005em; }
-.about-text {
-  margin: 0;
-  font-family: var(--font-cn);
-  font-size: 14.2px;
-  line-height: 1.88;
-  color: var(--ink-soft);
-}
-.about-text .lang--en { font-family: var(--font-ui); font-size: 14.8px; line-height: 1.68; }
-.mini-heading {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
-  margin: 0 0 4px;
-  font-family: var(--font-cn);
-  font-size: 15px;
-  font-weight: 700;
-  letter-spacing: .08em;
-  line-height: 1.4;
-  color: var(--ink);
-}
-.mini-heading .lang--en { font-family: var(--font-en-display); letter-spacing: -.005em; }
-.mini-heading__alt {
-  font-family: var(--font-ui);
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: .16em;
-  color: var(--ink-faint);
-}
-.now-list { margin: 0; border-top: 1px solid var(--line-strong); }
-.now-list > div {
-  display: grid;
-  grid-template-columns: 86px minmax(0, 1fr);
-  gap: 12px;
-  padding: 10px 0;
-  border-bottom: 1px dashed var(--line-strong);
-}
-.now-list dt {
-  font-family: var(--font-cn);
-  font-size: 11.5px;
-  font-weight: 700;
-  letter-spacing: .06em;
-  line-height: 1.75;
-  color: var(--ink-faint);
-}
-.now-list dt .lang--en { font-family: var(--font-ui); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: 9.5px; }
-.now-list dd { margin: 0; font-family: var(--font-cn); font-size: 13px; line-height: 1.7; color: var(--ink); }
-.now-list dd .lang--en { font-family: var(--font-ui); font-size: 13.4px; }
 .signature {
-  margin: 22px 0 0;
+  margin: 0;
   font-family: var(--font-en-display);
   font-size: 30px;
   font-style: italic;
@@ -2633,7 +2577,7 @@ html[data-lang="en"] .tool-area__alt { font-family: var(--font-cn); font-weight:
   color: var(--ink-soft);
 }
 
-.contact-wrap { min-width: 0; }
+.contact-wrap { min-width: 0; width: 100%; max-width: 580px; }
 .contact-card {
   position: relative;
   padding: 32px 30px 24px 36px;
@@ -3066,7 +3010,7 @@ html.is-theme-animating *::after {
   html[data-lang="en"] .sticky { width: 190px; }
   html[data-lang="en"] .sticky--works { width: 154px; }
   html[data-lang="en"] .sticky__main { font-size: 31px; }
-  .under-sheet { margin: -30px 6px 0 18px; padding: 14px 18px 16px; }
+  .under-sheet { margin: -30px 6px 0 18px; padding: 44px 18px 16px; }
   .tuck-dock { margin: -1px 6px 0 18px; }
   .works-grid { gap: 24px 20px; }
 
@@ -3138,8 +3082,7 @@ html.is-theme-animating *::after {
   .edu__time { text-align: left; display: flex; flex-wrap: wrap; gap: 2px 10px; }
   .edu__time span { display: inline; }
   .practice-head, .skills-head { grid-template-columns: 1fr; gap: 16px 28px; align-items: start; }
-  .about-grid { grid-template-columns: 1fr; gap: 30px; }
-  .contact-wrap { max-width: 640px; }
+  .about-grid { gap: 18px; }
   .ledger-item { grid-template-columns: 100px minmax(0, 1fr); gap: 8px 18px; }
   .ledger-aside {
     grid-column: 2;
@@ -3200,8 +3143,6 @@ html.is-theme-animating *::after {
   .ledger-desc { font-size: 13.2px; line-height: 1.76; }
   .tool-note { flex-direction: column; gap: 4px; padding: 12px 14px; }
 
-  .about-grid { gap: 26px; }
-  .about-lead { font-size: 16px; line-height: 1.8; }
   .contact-card { padding: 28px 20px 22px 26px; }
   .contact-card::before { left: 11px; top: 26px; bottom: 22px; }
   .postage { top: 16px; right: 16px; width: 54px; height: 68px; padding: 5px 3px; }
@@ -3269,7 +3210,7 @@ html.is-theme-animating *::after {
   .sec-label { font-size: 15.5px; }
   .sheet-foot { margin-top: 16px; padding-top: 10px; margin-left: var(--pad-l); margin-right: var(--pad-r); }
 
-  .under-sheet { margin: -22px 0 0 7px; padding: 11px 11px 12px; border-radius: 5px 5px 16px 16px; }
+  .under-sheet { margin: -22px 0 0 7px; padding: 33px 11px 12px; border-radius: 5px 5px 16px 16px; }
   .tuck-dock { margin: -1px 0 0 7px; gap: 34px; height: 40px; }
   .tuck { --tuck-h: 112px; width: 106px; }
   .tuck__bar { padding: 0 7px; gap: 4px; font-size: 9px; letter-spacing: .02em; }
@@ -3333,12 +3274,7 @@ html.is-theme-animating *::after {
   .tool-note { margin-top: 20px; font-size: 12.5px; }
 
   .about-head { margin-bottom: 20px; }
-  .about-lead { font-size: 15.5px; }
-  .about-text { font-size: 13.5px; line-height: 1.84; }
-  .about-text .lang--en { font-size: 14px; }
-  .now-list > div { grid-template-columns: 76px minmax(0, 1fr); gap: 10px; padding: 9px 0; }
-  .now-list dd { font-size: 12.5px; }
-  .signature { margin-top: 18px; font-size: 27px; }
+  .signature { font-size: 27px; }
   .contact-card { padding: 26px 16px 20px 24px; }
   .contact-card::before { left: 10px; }
   .contact-card__tape { left: 34px; width: 64px; }
@@ -3348,7 +3284,6 @@ html.is-theme-animating *::after {
   .contact-label { font-size: 10.5px; }
   .ico-ext { width: 15px; height: 15px; }
   .copy-btn { min-height: 36px; padding: 6px 12px; }
-  .now-list dt .lang--zh { letter-spacing: .02em; }
 
   .toast { bottom: calc(84px + env(safe-area-inset-bottom)); font-size: 12.5px; padding: 10px 16px; }
   .dock { border-radius: 16px; padding: 5px; }
